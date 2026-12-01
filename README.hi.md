@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-customs-doc-check-hero-en-light.webp" width="100%" alt="dsh-customs-doc-check: बाईं ओर प्लगइन का नाम, दो मूल्य-पंक्तियाँ और यह टिप्पणी है कि स्तंभ-नाम चीनी या अंग्रेज़ी दोनों हो सकते हैं और केवल पंजी की जाँच होती है; दाईं ओर पंक्ति 1 खुली है — वे आठ स्तंभ जिन्हें नियम पढ़ते हैं, हर एक पर उसे पढ़ने वाले नियम का टैग (CD-004, CD-002, CD-001 + CD-007, CD-001, CD-003, CD-005, CD-006), goodsName और amount खाली, और नीचे CD-001 की warn प्राप्ति">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-en-light.webp" width="100%" alt="dsh-customs-doc-check: बाईं ओर प्लगइन का नाम, दो मूल्य-पंक्तियाँ और यह टिप्पणी है कि स्तंभ-नाम चीनी या अंग्रेज़ी दोनों हो सकते हैं और केवल पंजी की जाँच होती है; दाईं ओर पंक्ति 1 खुली है — वे आठ स्तंभ जिन्हें नियम पढ़ते हैं, हर एक पर उसे पढ़ने वाले नियम का टैग (CD-004, CD-002, CD-001 + CD-007, CD-001, CD-003, CD-005, CD-006), goodsName और amount खाली, और नीचे CD-001 की warn प्राप्ति">
 </picture>
 
 # dsh-customs-doc-check
@@ -47,11 +47,11 @@ dsh plugin --profile <name> add dsh-customs-doc-check
 - **आपको क्या मिलता है**: «कौन-सी पंक्ति, कौन-सा कॉलम, क्या कमी है, कैसे सुधारना है» की सूची; हर न चल पाई जाँच `skipped` में कारण के साथ दर्ज होती है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="dsh-customs-doc-check की संरचना: JSON/YAML पंजी को 17 कैनोनिकल स्तंभों में सामान्यीकृत किया जाता है (उपनाम मिलान में केस, स्पेस, अंडरस्कोर और हाइफ़न नज़रअंदाज़ होते हैं, और कम से कम एक ज्ञात स्तंभ-नाम पहचानना ज़रूरी है), फिर सात नियम चलते हैं; हर नियम का एक ही निकास है — जो मिला वह issues[] में, जो नहीं चल सका वह अपने कारण के साथ skipped[] में, और जो नियम चला पर कुछ न मिला वह किसी में नहीं; दोनों चैनल एक ही रिपोर्ट में मिलते हैं (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 0, markdown + reportJson) और निर्णय समीक्षक के पास रहता है: अनुपालन, वर्गीकरण, सत्यता या शुल्क पर कोई निर्णय नहीं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="dsh-customs-doc-check की संरचना: JSON/YAML पंजी को 17 कैनोनिकल स्तंभों में सामान्यीकृत किया जाता है (उपनाम मिलान में केस, स्पेस, अंडरस्कोर और हाइफ़न नज़रअंदाज़ होते हैं, और कम से कम एक ज्ञात स्तंभ-नाम पहचानना ज़रूरी है), फिर सात नियम चलते हैं; हर नियम का एक ही निकास है — जो मिला वह issues[] में, जो नहीं चल सका वह अपने कारण के साथ skipped[] में, और जो नियम चला पर कुछ न मिला वह किसी में नहीं; दोनों चैनल एक ही रिपोर्ट में मिलते हैं (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 0, markdown + reportJson) और निर्णय समीक्षक के पास रहता है: अनुपालन, वर्गीकरण, सत्यता या शुल्क पर कोई निर्णय नहीं">
 </picture>
 
-![dsh-customs-doc-check का असली टर्मिनल रन](docs/assets/dsh-customs-doc-check-demo.gif)
+![dsh-customs-doc-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-customs-doc-check-hero-en-light.webp" width="100%" alt="dsh-customs-doc-check: a coluna esquerda traz o nome do plugin, duas linhas de valor e a nota de que os cabeçalhos podem estar em chinês ou em inglês e só o registo é verificado; à direita abre-se a linha 1 — as oito colunas que as regras leem, cada uma marcada com a regra que a lê (CD-004, CD-002, CD-001 + CD-007, CD-001, CD-003, CD-005, CD-006), goodsName e amount vazios, e por baixo o achado warn de CD-001">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-en-light.webp" width="100%" alt="dsh-customs-doc-check: a coluna esquerda traz o nome do plugin, duas linhas de valor e a nota de que os cabeçalhos podem estar em chinês ou em inglês e só o registo é verificado; à direita abre-se a linha 1 — as oito colunas que as regras leem, cada uma marcada com a regra que a lê (CD-004, CD-002, CD-001 + CD-007, CD-001, CD-003, CD-005, CD-006), goodsName e amount vazios, e por baixo o achado warn de CD-001">
 </picture>
 
 # dsh-customs-doc-check
@@ -47,11 +47,11 @@ Não decide se a declaração é verdadeira, se constitui uma declaração inexa
 - **O que recebe**: uma lista de «que linha, que coluna, o que falta, como corrigir»; cada verificação que não pôde ser executada aparece em `skipped` com o seu motivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-customs-doc-check: um registo JSON/YAML é normalizado em 17 colunas canónicas (a correspondência de alias ignora maiúsculas, espaços, underscores e hífenes, e pelo menos um nome de coluna conhecido tem de ser reconhecido) antes de sete regras correrem; cada regra tem uma só saída — o que encontrou vai para issues[], o que não pôde correr vai para skipped[] com o seu motivo, e uma regra que correu sem achados não entra em nenhuma; os dois canais convergem num único relatório (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 0, markdown + reportJson) e o veredito fica com o revisor: sem juízo de conformidade, classificação, veracidade ou direitos">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-customs-doc-check: um registo JSON/YAML é normalizado em 17 colunas canónicas (a correspondência de alias ignora maiúsculas, espaços, underscores e hífenes, e pelo menos um nome de coluna conhecido tem de ser reconhecido) antes de sete regras correrem; cada regra tem uma só saída — o que encontrou vai para issues[], o que não pôde correr vai para skipped[] com o seu motivo, e uma regra que correu sem achados não entra em nenhuma; os dois canais convergem num único relatório (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 0, markdown + reportJson) e o veredito fica com o revisor: sem juízo de conformidade, classificação, veracidade ou direitos">
 </picture>
 
-![dsh-customs-doc-check: execução real de terminal](docs/assets/dsh-customs-doc-check-demo.gif)
+![dsh-customs-doc-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

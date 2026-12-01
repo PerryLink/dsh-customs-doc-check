@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-customs-doc-check-hero-en-light.webp" width="100%" alt="dsh-customs-doc-check: the left column carries the plugin name, two value lines and the note that Chinese or English headers both work and only the register is checked; the right side opens up row 1 — the eight columns the rules read, each tagged with the rule that reads it (CD-004, CD-002, CD-001 + CD-007, CD-001, CD-003, CD-005, CD-006), goodsName and amount empty, and the CD-001 warn finding underneath">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-en-light.webp" width="100%" alt="dsh-customs-doc-check: the left column carries the plugin name, two value lines and the note that Chinese or English headers both work and only the register is checked; the right side opens up row 1 — the eight columns the rules read, each tagged with the rule that reads it (CD-004, CD-002, CD-001 + CD-007, CD-001, CD-003, CD-005, CD-006), goodsName and amount empty, and the CD-001 warn finding underneath">
 </picture>
 
 # dsh-customs-doc-check
@@ -49,8 +49,8 @@ It does not decide whether a declaration is truthful, whether it amounts to misd
 - **What you get back**: a list of "which row, which column, what is missing, how to fix it"; every check that could not run is listed in `skipped` with its reason.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="dsh-customs-doc-check structure: a JSON/YAML register is normalised into 17 canonical columns (alias matching ignores case, spaces, underscores and hyphens, and at least one known column name must be recognised) before seven rules run; each rule has exactly one exit — what it found goes to issues[], what could not run goes to skipped[] with its own reason, and a rule that ran and found nothing enters neither; both channels converge on one report (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 0, markdown + reportJson) and the verdict stays with the reviewer: no compliance, classification, truthfulness or duty judgement">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="dsh-customs-doc-check structure: a JSON/YAML register is normalised into 17 canonical columns (alias matching ignores case, spaces, underscores and hyphens, and at least one known column name must be recognised) before seven rules run; each rule has exactly one exit — what it found goes to issues[], what could not run goes to skipped[] with its own reason, and a rule that ran and found nothing enters neither; both channels converge on one report (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 0, markdown + reportJson) and the verdict stays with the reviewer: no compliance, classification, truthfulness or duty judgement">
 </picture>
 
 ## Three-step setup
@@ -134,7 +134,7 @@ Every PerryLink plugin is listed in the built-in DSH Desktop market: **Market �
 
 ### Examples
 
-![dsh-customs-doc-check: real terminal run](docs/assets/dsh-customs-doc-check-demo.gif)
+![dsh-customs-doc-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

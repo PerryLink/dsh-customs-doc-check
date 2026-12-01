@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-customs-doc-check-hero-zh-light.webp" width="100%" alt="dsh-customs-doc-check 配图：左列是插件名、两行价值句与「栏名中英皆可；只核台账」的说明；右侧把台账第 1 行摊开——规则读到的 8 个栏目各自标着读它的规则号（CD-004、CD-002、CD-001 + CD-007、CD-001、CD-003、CD-005、CD-006），商品名称与总价两格为空，下方是 CD-001 的一条 warn 发现：第 1 行 goodsName、amount 都为空">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-zh-light.webp" width="100%" alt="dsh-customs-doc-check 配图：左列是插件名、两行价值句与「栏名中英皆可；只核台账」的说明；右侧把台账第 1 行摊开——规则读到的 8 个栏目各自标着读它的规则号（CD-004、CD-002、CD-001 + CD-007、CD-001、CD-003、CD-005、CD-006），商品名称与总价两格为空，下方是 CD-001 的一条 warn 发现：第 1 行 goodsName、amount 都为空">
 </picture>
 
 # dsh-customs-doc-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-customs-doc-check
 
 ## 它是什么
 
-![dsh-customs-doc-check 真实终端运行](docs/assets/dsh-customs-doc-check-demo.gif)
+![dsh-customs-doc-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -53,8 +53,8 @@ dsh plugin --profile <name> add dsh-customs-doc-check
 - **它交什么**：一份「哪一行、哪一栏、差什么、怎么补」的清单；没能执行的检查逐条列入 `skipped` 并写明原因。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="dsh-customs-doc-check 结构图：JSON/YAML 台账经 17 个规范栏目归一（别名匹配忽略大小写、空格、下划线、连字符，且至少要认得一个已知栏名）进入 7 条规则的规则包；每条规则只有一个出口——命中的进 issues[]，没能执行的进 skipped[] 并逐条写明原因，跑过而未命中的规则两栏都不进；两条通道汇入同一份报告（error 0 / warn 1 / info 0，issueCount 1 / skippedCount 0，markdown + reportJson），结论留给审核人：不判合规、不判归类、不判真实性、不判税款">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="dsh-customs-doc-check 结构图：JSON/YAML 台账经 17 个规范栏目归一（别名匹配忽略大小写、空格、下划线、连字符，且至少要认得一个已知栏名）进入 7 条规则的规则包；每条规则只有一个出口——命中的进 issues[]，没能执行的进 skipped[] 并逐条写明原因，跑过而未命中的规则两栏都不进；两条通道汇入同一份报告（error 0 / warn 1 / info 0，issueCount 1 / skippedCount 0，markdown + reportJson），结论留给审核人：不判合规、不判归类、不判真实性、不判税款">
 </picture>
 
 ## 三步上手
