@@ -7,7 +7,7 @@
 
 # dsh-customs-doc-check
 
-Current version `0.2.17`.
+Current version `0.2.18`.
 
 **Check a customs declaration register row by row â€” you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
@@ -134,9 +134,9 @@ Every PerryLink plugin is listed in the built-in DSH Desktop market: **Market â†
 
 ### Examples
 
-![dsh-customs-doc-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
+![dsh-customs-doc-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 These are the plugin's real entry points; install once, then call one. The first row of the table below is the detailed walkthrough, the remaining rows are short cases.
 

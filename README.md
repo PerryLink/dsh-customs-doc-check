@@ -7,7 +7,7 @@
 
 # dsh-customs-doc-check
 
-当前版本 `0.2.17`。
+当前版本 `0.2.18`。
 
 **把报关单证台账逐行核一遍——输出「哪一行、哪一栏、差什么、怎么补」的清单，结论留给审核人。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-customs-doc-check
 
 ## 它是什么
 
-![dsh-customs-doc-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
+![dsh-customs-doc-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-customs-doc-check` 读取一份报关单证台账——栏名可以是中文或英文——核对这份台账自身，而不是它背后的申报：每行是否至少填写了品名与总价中的一项、商品编号是否为十位数字、币制是否为三位字母代码、单证编号是否重复、毛重是否不小于净重、已填写的申报日期是否可解析且不晚于核对日、品名栏是否残留未替换的模板占位符。
 

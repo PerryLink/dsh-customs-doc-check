@@ -51,9 +51,9 @@ Não decide se a declaração é verdadeira, se constitui uma declaração inexa
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-customs-doc-check: um registo JSON/YAML é normalizado em 17 colunas canónicas (a correspondência de alias ignora maiúsculas, espaços, underscores e hífenes, e pelo menos um nome de coluna conhecido tem de ser reconhecido) antes de sete regras correrem; cada regra tem uma só saída — o que encontrou vai para issues[], o que não pôde correr vai para skipped[] com o seu motivo, e uma regra que correu sem achados não entra em nenhuma; os dois canais convergem num único relatório (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 0, markdown + reportJson) e o veredito fica com o revisor: sem juízo de conformidade, classificação, veracidade ou direitos">
 </picture>
 
-![dsh-customs-doc-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
+![dsh-customs-doc-check: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 
