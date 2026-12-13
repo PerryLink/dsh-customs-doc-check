@@ -8,7 +8,7 @@
 
 # dsh-customs-doc-check
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Check a customs declaration register row by row — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
@@ -90,8 +90,11 @@ It does not decide whether a declaration is truthful, whether it amounts to misd
    Output (expected in `samples/quickstart/expected/result.json`):
 
    ```text
+   $ node samples/quickstart/run.mjs --check
    customs_doc_check: 1 issue(s) — error 0, warn 1, info 0
    skipped: 0
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    A screenshot is in `docs/assets/quickstart.png`.
@@ -311,7 +314,7 @@ The tool works in both `native` and `ptc` modes; for batch work (a quarter of re
 - **`CD-006` fires on a date in the future.** That is the check: a declaration dated after the review date means either the date or the review basis is wrong.
 - **The reader refuses a register it used to accept.** It found none of the known column names; the error names the columns it saw.
 - **The plugin installs but the tool never appears.** Check that `main` resolves to `lib/index.mjs` and that `pnpm run build` produced it; a wrong `main` makes the loader skip the entry silently.
-- **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-customs-doc-check@0.1.0 --dsh-version <runtime> --accept-risk`
+- **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-customs-doc-check@<version> --dsh-version <runtime> --accept-risk`
 - **`check` reports `manifest-peers` as failed.** The static checker compares against a hard-coded peer range that predates the 0.2 line. The runtime enforces peer compatibility at install time, so the declared range is the correct one; this is a known upstream issue in `dsh-plugin-dev`.
 - **Times look shifted.** All arithmetic is wall-clock on the input strings, with no timezone conversion.
 

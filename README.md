@@ -8,7 +8,7 @@
 
 # dsh-customs-doc-check
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **把报关单证台账逐行核一遍——输出「哪一行、哪一栏、差什么、怎么补」的清单，结论留给审核人。**
 
@@ -94,8 +94,11 @@ dsh plugin --profile <name> add dsh-customs-doc-check
    输出（对应 `samples/quickstart/expected/result.json`）：
 
    ```text
+   $ node samples/quickstart/run.mjs --check
    customs_doc_check: 1 issue(s) — error 0, warn 1, info 0
    skipped: 0
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    截图见 `docs/assets/quickstart.png`。
@@ -306,7 +309,7 @@ rows:
 - **`CD-006` 对一个未来日期报错。** 这正是检查的本意：申报日期晚于核对日，说明日期或核对基准至少有一个不对。
 - **读取器拒绝了一份以前能接受的材料。** 它没有找到任何已知的列名；错误信息会列出它看到的列。
 - **插件装上了但工具不出现。** 确认 `main` 解析到 `lib/index.mjs`，且 `pnpm run build` 已产出该文件；`main` 写错会让加载器静默跳过该条目。
-- **`dsh plugin add` 以不兼容为由拒绝安装。** peer 范围覆盖 `0.1.x` 与 `0.2.x`；若运行时在其之外，可显式豁免：`dsh plugin --profile <name> allow-version dsh-customs-doc-check@0.1.0 --dsh-version <runtime> --accept-risk`
+- **`dsh plugin add` 以不兼容为由拒绝安装。** peer 范围覆盖 `0.1.x` 与 `0.2.x`；若运行时在其之外，可显式豁免：`dsh plugin --profile <name> allow-version dsh-customs-doc-check@<version> --dsh-version <runtime> --accept-risk`
 - **`check` 把 `manifest-peers` 报为失败。** 静态检查器比对的是一份早于 0.2 世代的硬编码 peer 范围；安装期的 peer 校验以运行时为准，声明的范围才是正确的。这是 `dsh-plugin-dev` 的已知上游问题。
 - **时间看起来偏移。** 全部计算都是对输入字符串做墙上时钟运算，不做时区换算。
 

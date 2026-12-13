@@ -8,6 +8,8 @@
 
 # dsh-customs-doc-check
 
+Versão atual `0.2.21`.
+
 **Verifica linha a linha um registo de documentos de declaração aduaneira — obtém uma lista de que linha, que coluna e o que corrigir; o veredito fica com o revisor.**
 
 Um plugin verificador de dados para o DeepSeek Harness: lê um registo de documentos de declaração (os nomes das colunas podem estar em chinês ou em inglês), aplica o pacote de regras versionado que traz (CD-001..CD-007) e lista apenas as diferenças que consegue apontar dentro do material — nunca um veredito de conformidade, nunca uma conclusão de responsabilidade.
@@ -92,8 +94,11 @@ Não decide se a declaração é verdadeira, se constitui uma declaração inexa
    Saída (esperada em `samples/quickstart/expected/result.json`):
 
    ```text
+   $ node samples/quickstart/run.mjs --check
    customs_doc_check: 1 issue(s) — error 0, warn 1, info 0
    skipped: 0
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    Captura em `docs/assets/quickstart.png`.
@@ -289,7 +294,7 @@ A ferramenta funciona nos modos `native` e `ptc`; para trabalho em lote (um trim
 - **`CD-006` dispara numa data futura.** É essa a verificação: uma declaração datada depois da data de revisão significa que a data ou a base de revisão estão erradas.
 - **O leitor recusa um registo que antes aceitava.** Não encontrou nenhum dos nomes de coluna conhecidos; o erro enumera as colunas que viu.
 - **O plugin instala mas a ferramenta não aparece.** Confirme que `main` resolve para `lib/index.mjs` e que `pnpm run build` o produziu; um `main` errado faz o carregador saltar a entrada em silêncio.
-- **`dsh plugin add` recusa o pacote por incompatível.** O intervalo de peers cobre `0.1.x` e `0.2.x`; se o seu runtime ficar fora, conceda uma isenção explícita: `dsh plugin --profile <name> allow-version dsh-customs-doc-check@0.1.0 --dsh-version <runtime> --accept-risk`
+- **`dsh plugin add` recusa o pacote por incompatível.** O intervalo de peers cobre `0.1.x` e `0.2.x`; se o seu runtime ficar fora, conceda uma isenção explícita: `dsh plugin --profile <name> allow-version dsh-customs-doc-check@<version> --dsh-version <runtime> --accept-risk`
 - **`check` reporta `manifest-peers` como falha.** O verificador estático compara com um intervalo de peers fixo no código, anterior à linha 0.2. O runtime impõe a compatibilidade na instalação, pelo que o intervalo declarado é o correto; é um problema conhecido a montante em `dsh-plugin-dev`.
 - **Os horários parecem deslocados.** Toda a aritmética é de hora local sobre as cadeias fornecidas, sem conversão de fuso horário.
 

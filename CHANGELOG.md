@@ -2,6 +2,19 @@
 
 ## [Unreleased]
 
+## [0.2.21] - 2026-12-13
+
+### Fixed
+
+- **`samples/quickstart/run.mjs --check` now performs the golden comparison the five READMEs promise.** The flag used to be accepted and silently ignored, so the documented command exited 0 without asserting anything. It now diffs against `samples/quickstart/expected/result.json`, prints `golden samples/quickstart/expected/result.json matches` / `quickstart ok`, and exits 1 on divergence; the new `tests/quickstart.test.ts` pins the `--json` equality and the `--check` exit code and output.
+
+### Changed
+
+- Docs: the Spanish, Portuguese and Hindi READMEs now state the current version like the Chinese and English ones. No API change.
+- Docs: the five quickstart output blocks now show the real `--check` output (`golden samples/quickstart/expected/result.json matches` + `quickstart ok`). No API change.
+- Docs: the `allow-version` troubleshooting example no longer hard-codes `@0.1.0`; it uses the `@<version>` placeholder so it cannot drift from the package version.
+
+
 ## [0.2.20] - 2026-12-13
 
 ### Changed
