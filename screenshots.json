@@ -12,5 +12,38 @@
     "alt": "Animated dsh-customs-doc-check terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-customs-doc-check-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-customs-doc-check real tool-result card: the customs_doc_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the customs_doc_check tool result from a fixture session built with the tool's real output (33-test checker; 1 warn, 0 skipped). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T11:44:20.939Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-c/toolview-customs-doc-20261213/session.v4.jsonl",
+    "session_id": "toolview-customs-doc-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-c/scripts/capture-real-v2.mjs <token-url-file> toolview-customs-doc-20261213 customs_doc_check docs/assets/dsh-customs-doc-check-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"customs_doc_check\"]",
+      "card_state_ok": "[data-tool=\"customs_doc_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"customs_doc_check\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"customs_doc_check\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"customs_doc_check\" and the absolute sample path",
+      "output section is the tool's real render() text, starting with \"# dsh-customs-doc-check 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+      "output contains \"## 差异明细\" and \"### warn（1 条）\"",
+      "output contains \"`CD-001` [第1行 · 字段 goodsName] 第 1 行 goodsName、amount 都为空\"",
+      "output contains \"规则集声明的全部检查项均已执行。\"",
+      "zero page errors; viewport 1440x900"
+    ],
+    "image_sha256": "acd0bd12894b0399755e0f7ba0453c055005822d3f97da72e8915c6ee2d79014",
+    "image_bytes": 99171
   }
 ]

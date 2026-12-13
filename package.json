@@ -1,6 +1,6 @@
 {
   "name": "dsh-customs-doc-check",
-  "version": "0.2.19",
+  "version": "0.2.20",
   "description": "报关单证一致性核对（按公开的报关单填制规范核对单证间字段一致性，仅提示差异，不作出定性结论）",
   "type": "module",
   "main": "lib/index.mjs",
@@ -28,7 +28,8 @@
     "SECURITY.md",
     "docs/assets/quickstart.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/assets/dsh-customs-doc-check-tool-card-2026-12-13.png"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",

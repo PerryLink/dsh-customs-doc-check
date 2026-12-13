@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-hero-zh-light.webp" width="100%" alt="dsh-customs-doc-check 配图：左列是插件名、两行价值句与「栏名中英皆可；只核台账」的说明；右侧把台账第 1 行摊开——规则读到的 8 个栏目各自标着读它的规则号（CD-004、CD-002、CD-001 + CD-007、CD-001、CD-003、CD-005、CD-006），商品名称与总价两格为空，下方是 CD-001 的一条 warn 发现：第 1 行 goodsName、amount 都为空">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-customs-doc-check/main/docs/assets/dsh-customs-doc-check-tool-card-2026-12-13.png" width="100%" alt="dsh-customs-doc-check 真实工具结果卡片：DeepSeek Harness Web UI 中 customs_doc_check 工具调用展开后的输入参数与输出核对报告">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>customs_doc_check</code> 工具结果的真实渲染——输入为材料文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-customs-doc-check
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **把报关单证台账逐行核一遍——输出「哪一行、哪一栏、差什么、怎么补」的清单，结论留给审核人。**
 
@@ -357,7 +358,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"customs_doc_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":0}
 ```
 
-样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成：hero 横幅用 Pillow（zh / en × 深浅共四张），结构图是手写 SVG（深浅双版）；可重复执行：`python scripts/gen-readme-assets.py`。旧的单版流程图、hero 与演示图保留在 `docs/assets/` 供外链使用，README 只引用新生成的四张 hero 与 flow-v5 双版。
+样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。结构图与程序化 hero 横幅仍由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 生成（Pillow 画 zh / en 深浅四张 hero，手写 SVG 画深浅双版结构图；可重复执行：`python scripts/gen-readme-assets.py`）；**README 的 hero 已换成真实截图** `docs/assets/dsh-customs-doc-check-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH v0.3.0-rc.1 Web UI 渲染并 Playwright 截图（2026-12-13）。程序生成的旧 hero 横幅、单版流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 Topics：`deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `customs`, `doc`
 
