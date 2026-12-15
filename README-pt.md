@@ -180,6 +180,8 @@ Saída real deste plugin sobre o seu próprio fixture de teste `CD-001` — não
 | O peso bruto está `1,180` e o líquido `1,250` — isso é detetado? E se uma linha não tiver peso líquido? | O primeiro é reportado: `CD-005` compara os dois valores e reporta a linha em que o peso bruto é inferior ao líquido. Só os números são comparados e aceitam-se unidades (`12.5KGS`), e a regra nunca julga se o peso declarado é verdadeiro. Uma linha à qual falte um dos dois campos não é comparada de todo; se isso não deixar nada a comparar, a regra entra em `skipped` com o seu motivo em vez de ser reportada como diferença. |
 | O registo não traz data de declaração nenhuma e uma linha tem `2026-13-40` — o que é reportado? | A data impossível é reportada: `CD-006` exige que a data seja analisável e não posterior à data de verificação. A falta da data de declaração não é reportada como defeito — no momento da declaração essa coluna é 免予填报, sendo registada pelo sistema informático aduaneiro e não pelo declarante, pelo que a regra só verifica a data quando ela consta. Uma data que não se consegue analisar é reportada à parte e nunca é omitida em silêncio, e a regra não julga se a declaração foi feita dentro de um prazo legal. |
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Normas que segue
 
 | Documento | Número | Regras que o citam |
@@ -310,7 +312,7 @@ A ferramenta funciona nos modos `native` e `ptc`; para trabalho em lote (um trim
 
 | Superfície | Estado |
 |---|---|
-| Harness | Intervalo de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceitar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. **`engines.dsh` é declarado como `>=0.2.1-0 <0.3.0`** e o host aplica-o desde 0.2.1 |
+| Harness | Intervalo de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceitar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. **`engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0`** e o host aplica-o desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamada ao modelo) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para um lote de declarações use `ptc` |

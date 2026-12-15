@@ -7,7 +7,7 @@
  */
 
 import { canonicalJson } from './shared/report.ts'
-import { DISCLAIMER } from './shared/wording.ts'
+import { DISCLAIMER, findForbiddenWording } from './shared/wording.ts'
 import type { Issue, Report, Severity } from './shared/report.ts'
 
 const SEVERITY_ORDER: readonly Severity[] = ['error', 'warn', 'info']
@@ -21,6 +21,8 @@ export interface ReportView {
   summary: { error: number; warn: number; info: number }
   issueCount: number
   skippedCount: number
+  /** Non-fatal notes collected while reading the material. */
+  warnings: string[]
   markdown: string
   reportJson: string
 }
@@ -55,6 +57,7 @@ function issueLines(issues: readonly Issue[]): string[] {
  * @returns the structured view consumed by `output.render` and by tests.
  */
 export function buildView(report: Report): ReportView {
+  const warnings = report.warnings ?? []
   const lines: string[] = []
   lines.push(`# ${report.plugin} 检查结果`)
   lines.push('')
@@ -71,6 +74,14 @@ export function buildView(report: Report): ReportView {
   } else {
     lines.push(...issueLines(report.issues))
   }
+  if (warnings.length > 0) {
+    lines.push('## 材料解析提示')
+    lines.push('')
+    lines.push(`以下 ${warnings.length} 条提示来自材料读取阶段，相关部分可能未进入检查：`)
+    lines.push('')
+    for (const warning of warnings) lines.push(`- ${warning}`)
+    lines.push('')
+  }
   lines.push('## 未执行的检查')
   lines.push('')
   if (report.skipped.length === 0) {
@@ -85,6 +96,26 @@ export function buildView(report: Report): ReportView {
   lines.push('')
   lines.push(DISCLAIMER)
 
+  // Guard the renderer's own fixed wording only. Issue/material/skipped/warning
+  // text is produced from the input and must not be rejected here: a legitimate
+  // material may quote "违规" or "不合格" verbatim.
+  const generatedText = [
+    `# ${report.plugin} 检查结果`,
+    '检查对象：|检查时间：|规则集版本：|统计：',
+    '## 差异明细',
+    '## 材料解析提示',
+    '## 未执行的检查',
+    '本次执行的检查项未产生差异条目。',
+    '规则集声明的全部检查项均已执行。',
+    '依据：|条款：|建议核对：',
+    '---',
+    DISCLAIMER,
+  ].join('\n')
+  const hits = findForbiddenWording(generatedText)
+  if (hits.length > 0) {
+    throw new Error(`buildView: forbidden adjudicating wording in generated text: ${hits.join(', ')}`)
+  }
+
   return {
     plugin: report.plugin,
     target: report.target,
@@ -93,6 +124,7 @@ export function buildView(report: Report): ReportView {
     summary: report.summary,
     issueCount: report.issues.length,
     skippedCount: report.skipped.length,
+    warnings,
     markdown: lines.join('\n'),
     reportJson: canonicalJson(report),
   }

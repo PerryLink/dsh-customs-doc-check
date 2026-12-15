@@ -110,6 +110,7 @@ export function apply(ctx: Context, config: ConfigShape): () => void {
             },
             issueCount: { type: 'integer' },
             skippedCount: { type: 'integer' },
+            warnings: { type: 'array', items: { type: 'string' } },
             markdown: { type: 'string' },
             reportJson: { type: 'string' },
           },
