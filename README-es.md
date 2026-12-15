@@ -8,7 +8,7 @@
 
 # dsh-customs-doc-check
 
-Versión actual `0.2.21`.
+Versión actual `0.2.22`.
 
 **Comprueba fila por fila un registro de documentos de declaración aduanera: obtienes una lista de qué fila, qué columna y qué corregir; el veredicto queda en manos del revisor.**
 

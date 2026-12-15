@@ -8,7 +8,7 @@
 
 # dsh-customs-doc-check
 
-Versão atual `0.2.21`.
+Versão atual `0.2.22`.
 
 **Verifica linha a linha um registo de documentos de declaração aduaneira — obtém uma lista de que linha, que coluna e o que corrigir; o veredito fica com o revisor.**
 
