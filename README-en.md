@@ -8,7 +8,7 @@
 
 # dsh-customs-doc-check
 
-Current version `0.2.24`.
+Current version `0.2.25`.
 
 **Check a customs declaration register row by row — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
