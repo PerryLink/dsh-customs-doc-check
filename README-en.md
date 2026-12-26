@@ -26,6 +26,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline lo
 dsh plugin --profile <name> add dsh-customs-doc-check
 ```
 
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/CD-001-unsafe.json`)*
+
+
 Or install directly from the Git channel:
 
 ```bash
@@ -41,6 +48,8 @@ node samples/quickstart/run.mjs --check
 ```
 
 Expected summary output: `1 issue(s) — error 0, warn 1, info 0` (`skipped: 0`).
+
+**First-run chat prompt:** *"Validate `samples/quickstart/input/CD-001-unsafe.json` with `dsh-customs-doc-check` and list the triggered rule IDs, offending fields, and suggested fixes."*
 
 ![Quickstart run screenshot](docs/assets/quickstart.png)
 

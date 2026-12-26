@@ -26,6 +26,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 dsh plugin --profile <name> add dsh-customs-doc-check
 ```
 
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/CD-001-unsafe.json`，零准备直接可测)*
+
+
 或从 Git 通道安装最新主干版本：
 
 ```bash
@@ -41,6 +48,8 @@ node samples/quickstart/run.mjs --check
 ```
 
 预期输出摘要为 `1 issue(s) — error 0, warn 1, info 0`（`skipped: 0`）。
+
+**首跑对话示例**：*「用 `dsh-customs-doc-check` 核验 `samples/quickstart/input/CD-001-unsafe.json`，列出命中的规则编号、异常字段与修复建议。」*
 
 ![快速上手运行截图](docs/assets/quickstart.png)
 
