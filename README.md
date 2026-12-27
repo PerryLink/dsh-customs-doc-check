@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -61,6 +61,11 @@ node samples/quickstart/run.mjs --check
 请用 customs_doc_check 核查 samples/quickstart/input/CD-001-unsafe.json 这份报关单台账。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **7 条可配置报关单证规则（`CD-001`–`CD-007`）**：围绕品名/金额必填、10 位 HS 编码格式、ISO/国标 3 位大写币制代码、单证编号唯一性、毛重不小于净重、申报日期合法性（非未来日期且允许申报前留空）以及品名占位符残留提供结构化提示。
@@ -110,7 +115,7 @@ node samples/quickstart/run.mjs --check
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 - **参考标准**：《中华人民共和国海关进出口货物报关单填制规范》（海关总署公告 2019 年第 18 号）、GB/T 12406—2022《表示货币的代码》、《中华人民共和国海关进出口货物申报管理规定》
 
