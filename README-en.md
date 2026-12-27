@@ -5,7 +5,7 @@
 [中文](README.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline local read-only plugin
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Offline local read-only plugin
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -111,7 +111,7 @@ See [docs/configuration.md](docs/configuration.md) for full configuration schema
 ## Compatibility
 
 - **DeepSeek Harness**: `>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**: `>=24.9.0 <25` (pure ESM)
+- **Node.js**: `>=24.9.0 <25 || >=26.13.1` (pure ESM)
 - **Reference Standards**: GACC Announcement No. 18 (2019) *Customs Import/Export Declaration Form Completion Specification*, GB/T 12406—2022 *Codes for the Representation of Currencies*, and *Provisions of the Customs of the PRC on the Administration of Declaration of Import and Export Goods*
 
 ## Extensions & Advanced Usage

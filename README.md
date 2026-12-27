@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -116,7 +116,7 @@ node samples/quickstart/run.mjs --check
 ## 兼容性
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
+- **Node.js**：`>=24.9.0 <25 || >=26.13.1`（纯 ESM 模块）
 - **参考标准**：《中华人民共和国海关进出口货物报关单填制规范》（海关总署公告 2019 年第 18 号）、GB/T 12406—2022《表示货币的代码》、《中华人民共和国海关进出口货物申报管理规定》
 
 ## 扩展与进阶
