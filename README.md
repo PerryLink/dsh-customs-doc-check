@@ -5,8 +5,8 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 纯离线本地只读插件
-<!-- automd:compat -->
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式） · Node `^24.22.3 || >=26.13.1` · 纯离线本地只读插件
+<!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
 > npm 累计下载量：**6,287**（2026-10-07 至 2026-12-21，[官方 API 核验](https://api.npmjs.org/downloads/point/2026-10-07:2026-12-21/dsh-customs-doc-check)；npm 官方口径，含 CI/镜像/爬虫）
@@ -115,8 +115,8 @@ node samples/quickstart/run.mjs --check
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25 || >=26.13.1`（纯 ESM 模块）
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式）
+- **Node.js**：`^24.22.3 || >=26.13.1`（纯 ESM 模块）
 - **参考标准**：《中华人民共和国海关进出口货物报关单填制规范》（海关总署公告 2019 年第 18 号）、GB/T 12406—2022《表示货币的代码》、《中华人民共和国海关进出口货物申报管理规定》
 
 ## 扩展与进阶
@@ -157,3 +157,4 @@ pnpm run check
 本项目基于 [Apache-2.0](LICENSE) 许可证开源。
 
 <!-- automd:footer -->
+<!-- /automd:footer -->
