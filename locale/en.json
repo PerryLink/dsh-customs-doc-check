@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Customs document check",
-    "description": "Check a customs declaration register row by row — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer."
+    "description": "Check a customs declaration register row by row — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.",
+    "detail": "docs/MARKET-en.md"
   }
 }
